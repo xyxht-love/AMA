@@ -1,3 +1,7 @@
+![GitHub stars](https://img.shields.io/github/stars/htlin222/academic-manuscript-workflow?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/htlin222/academic-manuscript-workflow?style=flat-square)
+![License](https://img.shields.io/github/license/htlin222/academic-manuscript-workflow?style=flat-square)
+
 # Academic Manuscript Citation Workflow
 
 A professional, template-based workflow for automatically adding citations to academic manuscripts and generating properly formatted outputs using Pandoc with AMA citation style.
